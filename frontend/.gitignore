@@ -1,9 +1,6 @@
 # node_modules should never be committed
 node_modules/
 
-# Build output from Vite (what gets deployed)
-dist/
-
 # Local environment variables
 .env
 .env.*.local
